@@ -4,7 +4,6 @@
 </picture>
 
 <p>
-  <img src="https://img.shields.io/badge/available-from%20summer%202027-8250df?style=flat-square" alt="Available from summer 2027">
   <img src="https://img.shields.io/badge/open%20to-internships%20%26%20junior%20roles-2da44e?style=flat-square" alt="Open to internships and junior roles">
 </p>
 
@@ -58,7 +57,7 @@ I'm looking for an internship or a **Junior AI Engineer** role.
 <br>
 
 Buduję aplikacje na modelach językowych: RAG, ewaluacje, integracje LLM.
-Szukam stażu lub pracy jako **Junior AI Engineer** (od lata 2027).
+Szukam stażu lub pracy jako **Junior AI Engineer**.
 
 - **RAG i ewaluacje:** porównuję GraphRAG z Vector RAG na pytaniach single- i multi-hop (Faithfulness, Context Recall, koszt, latencja).
 - **AI w produkcie:** AutoDiag AI, zespołowy projekt diagnostyki samochodów przez OBD-II (5 osób).

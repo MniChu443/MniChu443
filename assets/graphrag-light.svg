@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="166" viewBox="0 0 440 166" role="img" aria-label="University project: GraphRAG vs Vector RAG">
+  <rect x="0.5" y="0.5" width="439" height="165" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="24" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">University project</text>
+  <text x="24" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1f2328">GraphRAG vs Vector RAG</text>
+  <text x="416" y="56" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-style="italic" fill="#59636e">in progress</text><text x="24" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">Comparing retrieval on multi-hop questions:</text><text x="24" y="107" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#59636e">quality, cost and latency, served as an API.</text><text x="24" y="144" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#1f2328">FastAPI  /  Neo4j  /  Ragas  /  Docker</text>
+</svg>
